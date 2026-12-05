@@ -1,0 +1,12 @@
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local secrets & environment files
+.env
+.env.*
+*.pem
+*.key
