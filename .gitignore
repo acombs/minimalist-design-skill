@@ -10,3 +10,7 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+
+# User-local personal taste calibration (never commit personal preferences)
+.taste-profile.local.md
+*.local.md

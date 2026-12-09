@@ -1,14 +1,31 @@
 {
-  "version": "1.1.0",
+  "version": "2.0.0",
   "canon_size": 13,
+  "type_scale_limit": 5,
+  "hard_patterns": "references/hard-patterns.md",
+  "linter_script": "scripts/design-lint.mjs",
+  "taste_profile_template": "references/taste-profile-template.md",
+  "specimens": {
+    "dashboard": "references/specimens/cockpit-dashboard.md",
+    "app": "references/specimens/cockpit-dashboard.md",
+    "briefing": "references/specimens/cockpit-dashboard.md",
+    "editorial": "references/specimens/editorial-monograph.md",
+    "portfolio": "references/specimens/editorial-monograph.md",
+    "landing": "references/specimens/editorial-monograph.md",
+    "docs": "references/specimens/technical-docs.md",
+    "dev-tool": "references/specimens/technical-docs.md",
+    "catalog": "references/specimens/catalog-showcase.md",
+    "ecommerce": "references/specimens/catalog-showcase.md"
+  },
   "universal_invariants": [
-    "Zero drop shadows — depth strictly via hairline rules, tonal stepping, or figure-ground polarity",
+    "Zero drop shadows — depth strictly via hairline rules, tonal stepping, or crisp figure-ground polarity (zero backdrop-filter blur)",
     "Neo-grotesk / geometric sans + monospace metadata default (serif reserved for Editorial Darkroom 23 or warm pull-quotes in Nordic 09)",
     "0px sharp corners on layout frames by default (3–6px beveled corners allowed only in Rams 06 and Nordic 09; tiny 6–8px circular LEDs strictly for Rams 06 hardware status — zero circular route discs or subway badges)",
+    "Strict 5-token modular type scale (--t-micro, --t-meta, --t-body, --t-sub, --t-display) + WCAG AA >= 4.5:1 contrast on all readable text",
     "95%+ neutral surface area with signal-only accent color (<2–5% viewport area)",
     "Principle over pastiche — translate modernist grid and hierarchy laws for real digital utility rather than literal transit or retro cosplay (no NYC MTA subway circles)",
     "Flush-left rag-right alignment (except centered ceremonial void in Japanese Ma 11)",
-    "Tabular numerals (font-variant-numeric: tabular-nums) on all specs, metrics, prices, and indices"
+    "Tabular numerals (font-variant-numeric: tabular-nums) + true minus signs (U+2212) on all specs, metrics, prices, and indices"
   ],
   "modes": [
     {

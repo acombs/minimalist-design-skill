@@ -1,31 +1,38 @@
-# Minimalist Design Studio (`minimalist-design-studio`)
+# Minimalist Design Studio (`minimalist-design-studio` v2.0)
 
-An Agent Skill for **design-first visual exploration** and **enforceable `DESIGN.md` compilation**, rooted in Massimo Vignelli, Swiss International grids, Dieter Rams / Braun industrial functionalism, Japanese *Ma*, museum white-cube clarity, and zero-glow architectural dark minimalism.
+An end-to-end Agent Skill for **design-first modernist exploration**, **executable design-system compilation**, and **automated minimalist code auditing**—rooted in Massimo Vignelli, Swiss International grids, Dieter Rams / Braun industrial functionalism, Japanese *Ma*, museum white-cube clarity, and zero-glow architectural dark minimalism.
 
-Instead of asking you to describe typography ratios or color theory in words—or letting an AI drift into generic "modern SaaS" cards—this skill walks through a fast 4-question intake, builds **3 contrasting live interactive HTML mockups of your actual screen** inside a single preview, supports component-level remixing, and compiles a strict, copy-ready `DESIGN.md` to govern your downstream build.
+Instead of stopping at vague moodboards or letting downstream coding sessions silently drift back into rounded-shadow SaaS slop, `minimalist-design-studio` runs a **5-phase closed loop**: inspects your idea (or existing repo), subtracts visual noise, lets you compare and live-tune 3 contrasting mockups, compiles `DESIGN.md` + ready-to-import CSS tokens, and mechanically verifies the built codebase with a zero-dependency linter.
 
 ---
 
-## How It Works (4-Phase Workflow)
+## How It Works (5-Phase Workflow)
 
-1. **Concrete 4-Question Intake** — Captures your product type (app/dashboard, landing page, portfolio, docs, catalog), real content anchor (no Lorem Ipsum), preferred mode + **Graphic Energy Dial (0–2)**, and density/polarity.
-2. **Visual Audition (3 Live Interactive Mockups)** — Generates a single self-contained interactive HTML preview containing:
-   - **Direction A (Canonical Fit):** Best match from the 13 curated archetypes.
-   - **Direction B (Contrast Axis):** Deliberately shifts polarity, warmth, or graphic restraint.
-   - **Direction C (Curated Synthesis):** Combines complementary component rules across archetypes.
-   - Built-in **Compare (`2×`)** side-by-side mode, **⊞ X-Ray** 12-column grid & anatomy overlay, and a plain-English Grammar Strip.
-3. **Pick or Component-Level Remix** — Lock one direction wholesale, dial restraint/density up or down, or mix specific parts (*"Direction A's bright white + Direction B's restrained Vignelli grid & open tables + Direction C's reading spine"*).
-4. **Compile Enforceable `DESIGN.md`** — Outputs a concrete 7-section design contract (exact CSS custom properties, typography scale, grid spine, component contracts, interactive/edge states, banned anti-patterns, and reference CSS) plus an optional 4-line enforcement rule for your project's `AGENTS.md` / `GEMINI.md`.
+1. **Adaptive Intake (Greenfield or Existing-App Redesign)**
+   - **Greenfield:** Fast 4-question intake capturing product type, real content anchor (zero Lorem Ipsum), mode + **Graphic Energy Dial (`0–2`)**, and density/polarity.
+   - **Existing-App Redesign:** Automatically scans your frontend stack, stylesheets, and live data, runs `design-lint.mjs` to produce a **Before Visual Debt Diagnosis**, and skips redundant questions.
+   - **Optional Personal Taste Profile:** Reads `.taste-profile.local.md` (gitignored, user-local) so future projects start calibrated to your eye.
+2. **The Rams Scalpel + Live Visual Audition (3 Contrasting Mockups)**
+   - Explicitly lists what visual chrome was **subtracted** before designing.
+   - Generates a single self-contained interactive HTML preview containing:
+     - **Direction A (Canonical Fit)**, **Direction B (Contrast Axis)**, **Direction C (Curated Synthesis)**, plus **`Before (Current)`** in Redesign Mode
+     - **Compare (`2×`)** side-by-side mode + **Desktop / Phone `390px`** viewport switcher
+     - **Live Taste Tuner Bar** — adjust Ground (`#FFFFFF` / `#FAF9F6` / `#E4E3DE` / `#0A0A0A`), Density, Rule Weight, Accent Budget, and Type Contrast live and export tuned tokens
+     - **Interactive Learning X-Ray (`Key: X`)** — 12-column grid overlay with clickable design-critique annotations teaching *why* each proportion works
+3. **Pick, Tune, or Component-Level Remix** — Lock a direction, import your Live Tuner export, or remix components across directions with enforced harmony rules.
+4. **Executable Design Compiler (`DESIGN.md` + Starter Tokens & Primitives)** — Outputs an 8-section `DESIGN.md` **plus** stack-native CSS tokens (`tokens.css` / Tailwind v4 `@theme`) and zero-shadow primitives, verified against WCAG AA contrast before handoff, plus an optional 5-line `AGENTS.md` rule.
+5. **Automated Minimalist Audit Gate (`scripts/design-lint.mjs`)** — Deterministic, zero-dependency static auditor that catches blurred shadows, unauthorized radii, Vignelli type-scale bloat (`> 5` font sizes), glassmorphism/gradients, zebra striping, NYC subway pastiche, missing `tabular-nums`, and WCAG contrast failures.
 
 ---
 
 ## Core Taste Invariants
 
-Every direction and compiled `DESIGN.md` enforces five foundational laws:
+Every direction, compiled `DESIGN.md`, and audited build enforces six foundational laws:
 
-- **Zero Drop Shadows** — Depth comes strictly from hairline rules, tonal surface stepping (`4–8%` neutral shifts), or black/white figure–ground contrast.
+- **Zero Drop Shadows** — Depth and floating overlays use strictly hairline rules, tonal surface stepping (`4–8%`), or crisp figure–ground contrast (zero `backdrop-filter: blur`).
 - **Neo-Grotesk & Monospace Default** — Clean sans-serifs (`Helvetica Neue`, `Inter`, `Archivo`, `Futura`) paired with tabular monospace metadata. Classical serifs are reserved exclusively for *Editorial Darkroom (`23`)* or subtle pull-quotes in *Nordic Domestic (`09`)*.
 - **Sharp Geometry (`0px` Default)** — Pure rectangles everywhere by default (zero circular route/step badges); subtle `3–6px` machined bevels appear only in *Braun/Rams (`06`)* and *Nordic/Vitsoe (`09`)*; tiny `6–8px` `50%` circles appear strictly for hardware live LEDs in *Braun/Rams (`06`)*.
+- **Strict 5-Token Type Scale & Optical Craft** — Hard cap of `<= 5` distinct `font-size` tokens (`--t-micro`..`--t-display`), `macro >= 2x micro` spacing rhythm, `tabular-nums`, true minus signs (`−`, U+2212), and **WCAG AA (`>= 4.5:1`)** contrast on all readable text.
 - **Signal-Only Color (`< 2–5%` Area)** — `95%+` neutral surfaces so a single surgical accent color marks hierarchy, primary actions, or semantic state.
 - **Anti-Slop & Anti-Pastiche Guardrail** — No glowing dark-mode gradients, glassmorphism, bubbly `20px` bento cards, zebra-striped tables, generic pill buttons, **or literal modernist cosplay** (such as NYC subway route circles or stacked all-black transit signboard slabs).
 
@@ -50,6 +57,20 @@ Every direction and compiled `DESIGN.md` enforces five foundational laws:
 
 ---
 
+## Standalone Design Auditor CLI (`design-lint.mjs`)
+
+Run directly against any CSS, HTML, JSX, TSX, Vue, or Svelte directory (requires Node.js 18+, zero `npm install`):
+
+```bash
+node ~/.gemini/config/skills/minimalist-design-studio/scripts/design-lint.mjs ./src
+# Optional flags:
+#   --radius-mode strict|bevel   (strict = 0px default; bevel = <=6px for Rams/Nordic)
+#   --max-sizes 5                (enforces Vignelli's 5-token type-scale ceiling)
+#   --json                       (machine-readable output for CI or agent gates)
+```
+
+---
+
 ## Installation
 
 ### Global Installation (Antigravity — available across all projects)
@@ -64,29 +85,28 @@ git clone https://github.com/acombs/minimalist-design-skill.git .agents/skills/m
 
 ---
 
-## Usage Examples
-
-Once installed, start a conversation and invoke the skill before writing frontend code:
-
-- *"Use `minimalist-design-studio` to design initial mockups and a `DESIGN.md` for my personal finance dashboard."*
-- *"Run `minimalist-design-studio` for our new studio landing page — keep it ultra-minimalist with high negative space."*
-- *"Use `minimalist-design-studio` at Editorial Signal Dial 1 (restrained Vignelli Unigrid & wayfinding) to explore mockups for our developer docs portal."*
-
----
-
 ## Repository Structure
 
-Designed with progressive disclosure so agents only load the exact mode and template files needed for each phase:
+Designed with progressive disclosure so agents only load the exact mode, specimen, and template files needed for each phase:
 
 ```text
 .
 ├── README.md
-├── SKILL.md                                        # Main 4-phase runbook, invariants & Graphic Energy Dial
+├── SKILL.md                                        # 5-phase runbook, invariants & Graphic Energy Dial
+├── scripts/
+│   └── design-lint.mjs                             # Zero-dependency Node ESM minimalist design auditor
 └── references/
-    ├── grammar-index.json                          # Compact 13-archetype routing index
-    ├── component-grammar.md                        # Component remix dictionary & state grammar
-    ├── mockup-harness-spec.md                      # 3-direction HTML preview harness & safety rules
-    ├── design-md-template.md                       # 7-section enforceable DESIGN.md compiler schema
+    ├── grammar-index.json                          # Compact 13-archetype & specimen routing index
+    ├── component-grammar.md                        # Component dictionary, 5-token scale & font pairing matrix
+    ├── hard-patterns.md                            # Tufte dataviz, zero-shadow elevation, motion, mobile & states
+    ├── mockup-harness-spec.md                      # Phase 2 harness spec (Live Taste Tuner, Before/After, X-Ray)
+    ├── design-md-template.md                       # Executable Phase 4 DESIGN.md + starter token compiler
+    ├── taste-profile-template.md                   # Optional user-local taste calibration schema
+    ├── specimens/                                  # 4 strict-5-scale gold-standard reference skeletons
+    │   ├── cockpit-dashboard.md
+    │   ├── editorial-monograph.md
+    │   ├── technical-docs.md
+    │   └── catalog-showcase.md
     └── archetypes/
         ├── mode-a-gallery-silence.md
         ├── mode-b-tactile-industrial.md
@@ -98,6 +118,6 @@ Designed with progressive disclosure so agents only load the exact mode and temp
 
 ## Security & Privacy
 
-- **100% static Markdown and JSON** — contains no executable scripts, binaries, post-install hooks, or external package dependencies.
-- **Zero external CDNs or telemetry** — generated preview mockups rely solely on native system typography stacks and inline CSS/SVG, keeping them CSP-safe and offline-capable.
-- **Safe DOM handling & strict write scope** — instructions enforce HTML escaping of user-provided strings and limit writes strictly to the conversation artifact directory and the active workspace's `DESIGN.md` (with explicit confirmation before touching `AGENTS.md` / `GEMINI.md`).
+- **Zero external dependencies or network access:** All documentation is static Markdown/JSON, and `scripts/design-lint.mjs` is a transparent, read-only static analyzer using exclusively Node.js built-in `node:fs` and `node:path` (zero third-party packages, zero network calls, zero `child_process`, zero `eval`, zero file writes).
+- **CSP-safe offline mockups:** Generated preview mockups rely solely on native system typography stacks and inline CSS/SVG—never remote CDNs or trackers.
+- **Safe DOM handling & strict write scope:** Enforces HTML escaping of user-provided strings and limits writes strictly to the conversation artifact directory, workspace design-system outputs, and (with explicit user consent) `AGENTS.md` or gitignored `.taste-profile.local.md`.

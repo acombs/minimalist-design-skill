@@ -76,3 +76,37 @@ When the user remixes components across archetypes in Phase 3, enforce these 4 h
    - Oversized Basel chapter/metric numerals (`3–6rem`, `05`)
    - Stark inverted black/white chambers (`05`, `24`) or inverted-black hover rows
    - Exposed CAD coordinate ticks & crisp directional arrows (`→`, `↗`, `↓`) (`10`)
+
+---
+
+## 4. Strict 5-Token Modular Type Scale & Optical Craft
+
+Vignelli's most violated rule in AI-generated UI is **type-size discipline** (*"use very few sizes"*). Never drift into 10–14 ad-hoc sizes (`0.66rem`, `0.70rem`, `0.74rem`, `0.82rem`, `0.94rem`). Hard-lock every project to **at most 5 tokens**:
+
+| Token | Utility / Cockpit Default | Editorial / Portfolio Default | Optical Tracking & Role |
+| :--- | :--- | :--- | :--- |
+| `--t-micro` | `0.6875rem` (`11px`) | `0.6875rem` (`11px`) | `+0.08em–0.12em` uppercase mono — kickers, tags, table `<th>` |
+| `--t-meta` | `0.75rem` (`12px`) | `0.75rem` (`12px`) | `+0.04em–0.08em` — tabs, ticker strip, captions, indices |
+| `--t-body` | `0.875rem` (`14px`) | `0.9375rem` (`15px`) | `0em` (`line-height: 1.52–1.65`) — prose, table cells, controls |
+| `--t-sub` | `1.0625rem` (`17px`) | `1.125rem` (`18px`) | `-0.015em` — storyline titles, KPI states, lead summaries |
+| `--t-display` | `clamp(1.5rem, 3cqi, 2.25rem)` | `clamp(2rem, 5cqi, 3.75rem)` | `-0.035em–-0.045em` (`line-height: 0.94–1.08`) — primary headline |
+
+### Optical Micro-Typography & Gestalt Proximity Laws
+- **Macro ≥ 2× Micro Spacing:** Gap *between* distinct sections (`32–64px`) must always be at least **2×** the gap *inside* a group (`8–16px`), allowing negative space to replace box borders.
+- **Inverse Tracking Curve:** Tight negative tracking on large display headings (`-0.035em` to `-0.045em`), zero tracking on body prose (`0em`), positive tracking on tiny uppercase labels (`+0.08em` to `+0.12em`).
+- **True Mathematical Characters:** Use real minus signs (`−1.50%`, U+2212) instead of hyphens (`-1.50%`), en-dashes for ranges (`01–05`), and `font-variant-numeric: tabular-nums` on every numeric readout, price, date, and index.
+- **WCAG AA Floor on Minimalist Grays:** Never drop readable metadata text below `4.5:1` contrast (on `#FFFFFF`, darken muted metadata to `#595959` or stronger—avoid `#888888`/`#999999` for functional labels).
+
+---
+
+## 5. Production Typeface Pairing Matrix (For Compiled `DESIGN.md`)
+
+Phase 2 HTML previews use CSP-safe native system stacks (`Helvetica Neue`, `Futura`, `Baskerville`, `SF Mono`). When compiling **Phase 4 `DESIGN.md`** for a production codebase, specify exact production fonts and OpenType features:
+
+| Archetype Lineage | Production Sans / Display | Production Monospace | OpenType Features |
+| :--- | :--- | :--- | :--- |
+| **Vignelli / Swiss (`01`, `02`, `04`)** | `Neue Haas Grotesk`, `Inter`, or `Archivo` | `IBM Plex Mono` or `JetBrains Mono` | `"tnum" 1, "cv05" 1` |
+| **Basel Geometric (`05`)** | `Futura`, `Space Grotesk`, or `Plus Jakarta Sans` | `IBM Plex Mono` | `"tnum" 1, "ss01" 1` |
+| **Braun / Nordic / CAD (`06`, `09`, `10`)** | `Inter`, `DM Sans`, or `Helvetica Neue` | `IBM Plex Mono` or `Berkeley Mono` | `"tnum" 1, "zero" 1` |
+| **Gallery / Zen Ink (`08`, `11`, `13`, `17`)** | `Helvetica Neue` (`300`/`400`), `Inter`, or `Söhne` | `IBM Plex Mono` | `"tnum" 1` |
+| **Editorial Darkroom (`23`)** | `Newsreader`, `Instrument Serif`, or `Baskerville` + `Inter` body | `IBM Plex Mono` | `"tnum" 1, "liga" 1` |
