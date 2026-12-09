@@ -20,19 +20,19 @@ Every mockup and compiled `DESIGN.md` obeys these laws unless the user explicitl
 
 1. **Zero Drop Shadows:** Never use blurred box-shadows for elevation. Create hierarchy strictly through **hairline rules**, **tonal surface stepping** (4–8% neutral shifts), or **figure–ground contrast**.
 2. **Neo-Grotesk & Monospace Default:** Default to crisp neo-grotesk or geometric sans-serif typography (`Helvetica Neue`, `Inter`, `Archivo`, `Futura`) paired with monospace metadata (`SF Mono`, `IBM Plex Mono`). Use classical serifs **only** in *Editorial Darkroom* (`23`) or subtle pull-quotes in *Nordic Domestic* (`09`).
-3. **Sharp Geometry (`0px` Default):** Use `0px` corners on layout frames, bands, cards, tables, and buttons. Soft bevels (`3px–6px`) are allowed **only** in *Braun/Rams* (`06`) and *Nordic/Vitsoe* (`09`). Pure `50%` circles are allowed **only** for semantic status dots or Wayfinding route badges (`02`). Never generate bubbly `16px–24px` bento cards or generic pill buttons.
-4. **Signal-Only Color (`< 5%` Area):** Keep 95%+ of the viewport neutral (white, Swiss off-white, cast stone, warm birch, matte aluminum, sumi black, or warm espresso). Use saturated accent color strictly to encode hierarchy, primary action, or semantic state.
-5. **Anti-Slop Guardrail:** Ban purple/blue glowing SaaS gradients, glassmorphism, zebra-striped tables, centered bold-sans hero clichés, and floating card clutter.
+3. **Sharp Geometry (`0px` Default):** Use `0px` corners on layout frames, bands, cards, tables, tags, and buttons. Soft bevels (`3px–6px`) are allowed **only** in *Braun/Rams* (`06`) and *Nordic/Vitsoe* (`09`). Pure `50%` circles are allowed **only** for tiny `6–8px` hardware live/status LEDs in *Braun/Rams* (`06`) — **never** for circular route badges, letter discs, bubbly `16px–24px` bento cards, or generic pill buttons.
+4. **Signal-Only Color (`< 2–5%` Area):** Keep 95%+ of the viewport neutral (bright crisp white, Swiss off-white, cast stone, warm birch, matte aluminum, sumi black, or warm espresso). Use saturated accent color strictly to encode hierarchy, primary action, or semantic state (`< 2%` in restrained Vignelli / editorial utility modes).
+5. **Anti-Slop & Anti-Pastiche Guardrail:** Ban purple/blue glowing SaaS gradients, glassmorphism, zebra-striped tables, centered bold-sans hero clichés, floating card clutter, **and literal modernist cosplay/pastiche** (such as NYC MTA subway circular route discs, stacked all-black signboard slabs, or four-color primary transit badges). Always translate Vignelli's *principles* (clarity, strict alignment, rule hierarchy), never his transit *costume*.
 
-## Optional "Playful Accent" Dial (0–2)
+## Optional Graphic Energy Dial (0–2)
 
-Playfulness lives **inside** modernist grid discipline—never via cartoon shapes, bounce animations, or pastel gradients:
+Visual punch lives **inside** modernist grid discipline—never via cartoon shapes, bounce animations, subway-disc cosplay, or pastel gradients:
 
-| Level | Name | Permitted Playful Devices |
+| Level | Name | Permitted Graphic Devices |
 | :--- | :--- | :--- |
 | **0** | **Architectural Restraint** | Strict monochrome or single muted accent (`08`, `11`, `13`, `17`, `23`). Zero decorative badges. |
-| **1** | **Functional Signal** | One crisp high-contrast signal color (Vignelli vermilion, Zurich cobalt, Rams safety orange), crisp directional arrows (`→`), and tiny live status dots (`01`, `04`, `06`, `10`, `24`). |
-| **2** | **Graphic & Wayfinding Energy** | Color-coded circular MTA-style category/step discs (`02`), bold structural header/accent color bands (`01`), oversized architectural section numerals (`05`), exposed drafting coordinate ticks (`10`), or bold inverted black-on-hover index rows. |
+| **1** | **Editorial Signal *(Default Swiss/Vignelli)*** | Crisp `#FFFFFF` (or neutral) canvas, slim `#111111` top band with a `3px` signal hairline (`#C81E1E`, `#0047AB`, `#E85D04`), numbered `01–05` tabs, `1px` sharp rectangular micro-tags, open `2px`-ruled light tables, crisp directional arrows (`→`), and tiny hardware status LEDs (`01`, `02`, `04`, `06`, `10`, `24`). |
+| **2** | **Expressive Graphic Tension** | Bold `4–6px` structural header/accent color bands (`01`), oversized Basel architectural section numerals (`05`), stark inverted black/white chambers (`05`, `24`), exposed drafting coordinate ticks (`10`), or bold inverted black-on-hover index rows — **still zero circular subway discs**. |
 
 ---
 
@@ -44,7 +44,7 @@ Do **not** load all reference files upfront. Read only what the active phase req
 - **Phase 2 Mockups:** Read **only** the 1–3 relevant Mode packs for the chosen candidates:
   - [references/archetypes/mode-a-gallery-silence.md](./references/archetypes/mode-a-gallery-silence.md) *(11 Ma, 17 White Cube, 08 Concrete)*
   - [references/archetypes/mode-b-tactile-industrial.md](./references/archetypes/mode-b-tactile-industrial.md) *(06 Rams, 09 Nordic, 10 Spec Sheet)*
-  - [references/archetypes/mode-c-swiss-graphic.md](./references/archetypes/mode-c-swiss-graphic.md) *(01 Unigrid, 02 Wayfinding, 04 Müller-Brockmann, 05 Basel)*
+  - [references/archetypes/mode-c-swiss-graphic.md](./references/archetypes/mode-c-swiss-graphic.md) *(01 Unigrid, 02 Restrained Wayfinding, 04 Müller-Brockmann, 05 Basel)*
   - [references/archetypes/mode-d-architectural-dark.md](./references/archetypes/mode-d-architectural-dark.md) *(13 Zen Ink, 23 Editorial Darkroom, 24 Split-Canvas)*
 - **Phase 2 Preview Shell:** Read [references/mockup-harness-spec.md](./references/mockup-harness-spec.md) when assembling the 3-direction interactive HTML preview artifact.
 - **Phase 3 Remixing:** Read [references/component-grammar.md](./references/component-grammar.md) whenever the user mixes components across archetypes or needs clear design-language explanations.
@@ -61,14 +61,14 @@ Ask all 4 questions together in a single turn (use `ask_question` for the multip
 1. **Product Type:** What are we designing?
    - *Options:* Web App / Dashboard · Marketing / Landing Page · Portfolio / Studio / Editorial · Documentation / Technical Tool · Catalog / E-commerce
 2. **Real Content Anchor:** Ask for the brand/project name, 1-sentence purpose, and 3–5 real items, metrics, or actions that belong on the primary screen. *(Never use Lorem Ipsum—if the user only gives a topic, invent realistic domain-accurate copy and label it as draft copy.)*
-3. **Spectrum Mode & Playfulness Dial:** Where should the visual direction sit?
+3. **Spectrum Mode & Graphic Energy Dial:** Where should the visual direction sit?
    - *Options:*
      - *Show me range (Recommended)* — 3 contrasting directions across modes
      - *Gallery Silence (Ultra-minimal, airy)*
      - *Tactile Industrial (Warm, machined, functional)*
-     - *Swiss Graphic & Playful (Bold bands, wayfinding discs, giant numerals)*
+     - *Swiss Graphic & Editorial Wayfinding (Crisp white, slim Vignelli bands, numbered tabs, hairline tables)*
      - *Architectural Dark / Split Polarity*
-   - Plus optional **Playful Accent Dial** (`0 = Ultra-Restrained`, `1 = Crisp Signal`, `2 = Graphic / Playful Wayfinding`).
+   - Plus optional **Graphic Energy Dial** (`0 = Architectural Restraint`, `1 = Editorial Signal`, `2 = Expressive Graphic Tension`).
 4. **Density & Polarity:**
    - *Options:* Airy / Editorial vs. Information-Dense / Utility; Light, Dark, or Surprise Me.
 
@@ -78,8 +78,8 @@ Ask all 4 questions together in a single turn (use `ask_question` for the multip
 
 1. Read [references/grammar-index.json](./references/grammar-index.json) and select **3 genuinely distinct directions** tailored to the user's product type and preferences:
    - **Direction A (Canonical Fit):** The strongest native archetype match for the use case.
-   - **Direction B (Contrast Axis):** Shifts polarity, warmth, or playfulness dial so the user feels real contrast.
-   - **Direction C (Curated Synthesis):** Intentionally pairs complementary component grammars from two archetypes (e.g., *01 Vignelli Unigrid header + 06 Rams functional controls*, or *04 Müller-Brockmann Col-5 spine + 02 MTA semantic route badges*).
+   - **Direction B (Contrast Axis):** Shifts polarity, warmth, or graphic restraint dial so the user feels real contrast.
+   - **Direction C (Curated Synthesis):** Intentionally pairs complementary component grammars from two archetypes (e.g., *01 Vignelli Unigrid slim header + 06 Rams functional controls*, or *04 Müller-Brockmann Col-5 spine + 02 Restrained Wayfinding numbered tabs & 1px status tags*).
 2. Read the corresponding Mode files under `references/archetypes/` and [references/mockup-harness-spec.md](./references/mockup-harness-spec.md).
 3. **Match the UI to the actual product type:**
    - If building a **Dashboard / App**, mock real app chrome: navigation, KPI/metric strip, filter bar, data table/list, detail inspector or form—**not** a marketing hero page.
@@ -99,8 +99,8 @@ Ask all 4 questions together in a single turn (use `ask_question` for the multip
 
 Ask the user how they want to proceed (using `ask_question` when available):
 - **Lock Direction A**, **Lock Direction B**, or **Lock Direction C**
-- **Remix components across directions** (e.g., *"A's header & grid + B's warm palette + C's table & playful badges"*)
-- **Tune a dial** (*More playful / More ultra-minimal / Denser / Darker*)
+- **Remix components across directions** (e.g., *"A's bright white + B's restrained Vignelli grid & open tables + C's reading spine"*)
+- **Tune a dial** (*More graphic punch / More ultra-minimal / Denser / Darker*)
 
 If the user remixes or tunes a dial:
 1. Consult [references/component-grammar.md](./references/component-grammar.md) to verify the combination stays harmonious (no clashing radii, shadows, or competing accents).

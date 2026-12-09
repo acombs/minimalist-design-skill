@@ -1,74 +1,76 @@
-# Mode C: Swiss Graphic & Wayfinding (Structured & Playful Modernism)
+# Mode C: Swiss Graphic & Editorial Wayfinding (Structured Modernism)
 
-**Position on Spectrum:** Bold graphic architecture, Vignelli discipline, kinetic wayfinding signals, and structured playful accents.
-**Archetypes Covered:** `01` Vignelli Unigrid · `02` Vignelli Wayfinding · `04` Müller-Brockmann Swiss Grid · `05` Basel Modular Grid.
+**Position on Spectrum:** Disciplined Vignelli architecture, restrained digital wayfinding, Müller-Brockmann asymmetry, and bold monochrome graphic tension.
+**Archetypes Covered:** `01` Vignelli Unigrid · `02` Vignelli Wayfinding (Restrained) · `04` Müller-Brockmann Swiss Grid · `05` Basel Modular Grid.
 
 ---
 
 ## 01. Vignelli Unigrid (NYC / Knoll / NPS Modernism)
 
 - **Lineage:** Massimo Vignelli (*The Vignelli Canon*, 1977 National Park Service Unigrid, Knoll International).
-- **Core Philosophy:** Unshakable structural order anchored by a thick horizontal black top band, strict flush-left 12-column alignment, hierarchical ink rules (`6px` → `4px` → `1px`), and ONE surgical vermilion accent (`< 3%` viewport area).
+- **Core Philosophy:** Unshakable structural order anchored by a dark horizontal top band, strict flush-left 12-column alignment, hierarchical ink rules (`3–6px` → `2px` → `1px`), and ONE surgical vermilion accent (`< 2–3%` viewport area).
 
 ### Design Tokens
 ```css
---bg: #ffffff;
---surface-band: #0e0e0e;
---surface-alt: #f4f4f2;
+--bg: #ffffff;             /* Crisp bright Swiss white */
+--surface-band: #111111;   /* Slim structural top band */
+--surface-alt: #f5f5f4;
 --ink: #0e0e0e;
 --ink-muted: #262626;
 --ink-meta: #555555;
 --rule: #0e0e0e;
---accent: #d92323;   /* Vignelli Vermilion — <3% area */
+--rule-subtle: #dedede;
+--accent: #c81e1e;         /* Vignelli Vermilion (#c81e1e / #d92323) — <3% area */
 --radius: 0px;
 ```
 
 ### Grid, Typography & Components
 - **Grid:** 12-column mathematical Unigrid (`7 / 5` hero split separated by a `1px` vertical hairline, 3-col hairline-divided showcase chambers, `4 / 8` spec section).
-- **Typography:** Heavy condensed/bold neo-grotesk display (`-0.04em` tracking, `line-height: 0.94`, `2.3–4.2rem`) contrasted sharply with small uppercase tracked labels (`0.72–0.76rem`, `+0.08em`). Flush-left rag-right everywhere (`46ch` lead measure).
-- **Masthead:** Full-bleed solid black Unigrid band (`#0e0e0e`) topped with a `6px solid #d92323` structural stripe, white bold brand mark, uppercase nav, and compact vermilion edition/action tag.
-- **Cards / Showcase:** Zero outer floating boxes—3 contiguous vertical chambers divided by `1px solid #0e0e0e` vertical hairlines, each anchored by a bold index numeral (`01`, `02`, `03`).
-- **Tables / Specs:** `4fr` section header crowned by a `4px solid #0e0e0e` top bar opposite an `8fr` crisp `1px`-ruled horizontal table.
-- **Buttons / CTAs:** Solid `#0e0e0e` zero-radius uppercase block button shifting cleanly to `#d92323` on hover + `2px` outlined secondary.
-- **App / Dashboard Adaptation:** Use the thick black Unigrid bar as the global app header (with `4–6px` vermilion top edge), hairline-divided 3-column metric bands (no floating cards), and crisp black-ruled data tables with surgical vermilion active-tab indicators.
+- **Typography:** Heavy condensed/bold neo-grotesk display (`-0.04em` tracking, `line-height: 0.94–1.04`, `2.2–4.2rem`) contrasted sharply with small uppercase tracked labels (`0.68–0.76rem`, `+0.08em`). Flush-left rag-right everywhere (`46ch` lead measure).
+- **Masthead:** Full-bleed dark Unigrid band (`#111111` / `#0e0e0e`) topped with a `3px` vermilion hairline (apps/utility) or `6px` structural stripe (Dial 2 editorial/posters), crisp uppercase brand mark, uppercase nav, and compact edition/action control.
+- **Cards / Showcase:** Zero outer floating boxes—3 contiguous vertical chambers divided by `1px` vertical hairlines, each anchored by a crisp index numeral (`01`, `02`, `03`).
+- **Tables / Specs:** Open light tables crowned by a `2px solid #111111` header rule (reserve heavier `4px` bars strictly for editorial chapter dividers—avoid solid black table header slabs).
+- **Buttons / CTAs:** Solid `#111111` zero-radius uppercase block button shifting cleanly to `#c81e1e` on hover + `1px–2px` outlined secondary.
+- **App / Dashboard Adaptation:** Use a slim black Unigrid bar as the global app header (with a `3px` vermilion top hairline), hairline-divided 3-column summary bands (no floating cards), and open `2px`-ruled light data tables with surgical vermilion active-tab bottom rules.
 
-- **Signature Move:** Anchor the top of the page with a thick black horizontal band + `6px` vermilion stripe, using a strict rule hierarchy (`6px`, `4px`, `1px`) instead of cards or shadows.
-- **What Breaks It:** Any border-radius, drop shadows, centered body copy, or adding a second accent color.
+- **Signature Move:** Anchor the page with a dark horizontal top band + surgical vermilion hairline (`3px` restrained / `6px` expressive), using a strict rule hierarchy instead of cards or shadows.
+- **What Breaks It:** Any border-radius, drop shadows, centered body copy, solid black table header slabs on every widget, or adding a second competing brand accent color.
 
 ---
 
-## 02. Vignelli Wayfinding (1970 NYC MTA Subway Signage)
+## 02. Vignelli Wayfinding (Restrained Information Architecture)
 
-- **Lineage:** Massimo Vignelli & Bob Noorda (Unimark International, 1970 NYCTA Graphics Standards Manual).
-- **Core Philosophy:** High-contrast utilitarian signage with **playful-yet-disciplined semantic color coding**: stark black overhead signboards, crisp white horizontal divider rules, directional arrows (`→`, `↓`), and circular colored route badges.
+- **Lineage:** Massimo Vignelli & Bob Noorda (*Unimark International* information systems, *The Vignelli Canon*)—distilled into calm, scannable digital utility rather than literal NYC transit signage cosplay.
+- **Core Philosophy:** Split-second horizontal scannability achieved through **bright crisp Swiss white (`#FFFFFF`), a single slim `#111111` top band crowned by a `3px` vermilion hairline (`#C81E1E`), a quiet `#F5F5F4` horizontal utility strip, numbered tabs (`01–05`), open `2px`-ruled light tables, crisp `1px` rectangular micro-tags, and quiet directional arrows (`→`)**—with **zero circles** and `< 2%` accent coverage.
 
 ### Design Tokens
 ```css
---bg: #f5f5f3;
---surface-sign: #080808;
---surface-white: #ffffff;
---ink: #080808;
---ink-on-sign: #ffffff;
---badge-red: #ee352e;
---badge-blue: #0039a6;
---badge-green: #00933c;
---badge-amber: #fccc0a;
---radius-frame: 0px;
---radius-badge: 50%; /* Strictly for circular route/step discs */
+--bg: #ffffff;             /* Bright crisp Swiss white */
+--surface-band: #f5f5f4;   /* Quiet secondary strip & side panel */
+--surface-header: #111111; /* Slim dark top band ONLY */
+--ink: #111111;
+--ink-muted: #404040;
+--ink-meta: #666666;
+--rule-subtle: #e0e0de;
+--rule-strong: #111111;    /* 2px open section & table headers */
+--accent: #c81e1e;         /* Surgical vermilion hairline & alert (<2% area) */
+--signal-pos: #146c43;     /* Muted architectural green (telemetry/gains) */
+--signal-warn: #8a5a00;    /* Muted ochre caution (telemetry/status) */
+--radius: 0px;             /* Pure 0px geometry everywhere — zero circles */
 ```
 
 ### Grid, Typography & Components
-- **Grid:** Stacked horizontal signboard bands + full-width tabular directory rows (built for split-second horizontal scanning).
-- **Typography:** Crisp sentence-case medium/bold grotesk (`-0.025em`), high x-height, generous contrast.
-- **Masthead:** Solid `#080808` sign band with `14px` top padding above the signature `2px solid #ffffff` horizontal rule, circular brand disc (`K`), and white links.
-- **Directory / Objects:** Full-width horizontal rows (`1px solid #080808` borders) pairing a `30px` colored circular disc (`1`, `2`, `3`), bold title/role, description, tabular price/metric, and right-hand directional arrow (`→`).
-- **Tables / Specs:** High-contrast timetable inside a `2px solid #080808` frame—solid black left key column (`#080808`, white text) opposite bold white value cells.
-- **Buttons / CTAs:** Solid inverted white-on-black (`#ffffff` on `#080808`) rectangular action buttons prefixed with `→`.
-- **Playful Accent Usage:** This is the canonical source for **Playful Dial = 2**—borrow the circular semantic badges (`22–30px` discs encoding categories, steps, statuses, or sections) and directional arrows to inject joyful graphic clarity without losing discipline.
-- **App / Dashboard Adaptation:** Phenomenal for onboarding flows, multi-step tools, status dashboards, navigation directories, and catalogs where users need instant visual wayfinding.
+- **Grid:** Strict 12-column horizontal wayfinding grid: slim masthead + quiet light utility/ticker strip, 3-chamber hairline summary bands, `1.7fr / 1fr` primary editorial + sidebar splits, and open `3×4` hairline KPI/status matrices. Zero floating boxes.
+- **Typography:** Crisp neo-grotesk headings (`-0.035em` tracking, `line-height: 1.06`) paired with tracked uppercase monospace (`+0.08em–0.12em`) kickers, section indices (`01`, `02`, `03`), and tabular numbers (`font-variant-numeric: tabular-nums`).
+- **Masthead:** Slim `#111111` top bar with a `3px solid #c81e1e` top hairline (never a heavy `6px` slab or circular brand disc), crisp white uppercase brand title + quiet monospace edition subtitle, sitting directly above a quiet `#f5f5f4` horizontal strip divided by `1px` vertical hairlines.
+- **Navigation / Tabs:** Numbered Swiss editorial tabs (`01 Today`, `02 Themes`, `03 Regime`...) on `#ffffff` over a `2px solid #111111` baseline; active tab marked strictly by a `3px` vermilion bottom bar (`box-shadow: inset 0 -3px 0 #c81e1e`) and high-contrast ink—zero pills or circles.
+- **Semantic Status & Micro-Tags:** Sharp `0px` rectangular `1px` outlined tags (`font-family: var(--font-mono)`, `0.66rem`, uppercase, `+0.08em` tracking, `#cccccc` border by default; `#c81e1e` or `#146c43` border strictly for genuine alerts or emerging signals). **Never circular colored discs.**
+- **Tables & Directories:** Open Swiss editorial tables with **light `2px solid #111111` bottom-ruled headers** (never solid black header slabs), `1px solid #e2e2e0` row dividers, subtle `#f7f7f6` hover fill, right-aligned tabular figures, and quiet right-hand `→` action cues.
+- **Buttons / CTAs:** Crisp `1px` outlined uppercase monospace controls on the dark masthead shifting cleanly to `#c81e1e` on hover; solid `#111111` `0px` rectangles or bare `→` directional text actions inside content bands.
+- **App / Dashboard Adaptation:** The canonical light-mode grammar for data-dense apps, financial cockpits, operational dashboards, multi-tab briefings, directories, and technical tools where split-second scanning must stay crisp and calm all day.
 
-- **Signature Move:** Pair stark black-and-white signage architecture with small, circular color-coded badges used strictly as semantic identifiers (categories, statuses, steps).
-- **What Breaks It:** Using colored discs randomly without consistent meaning, softening the black/white contrast, or rounding rectangular containers.
+- **Signature Move:** Translate Vignelli's wayfinding discipline—bright pure white (`#FFFFFF`), clear numeric indexing (`01–05`), quiet rectangular `1px` tags, open `2px`-ruled light tables, and a single slim `#111111` + `3px` vermilion header band—without resorting to transit cosplay.
+- **What Breaks It:** Literal NYC MTA subway pastiche (colored circular route discs like `(1)` `(A)` `(M)`, stacked all-black signboard boxes across every section, four-color primary rainbow badges), solid black table header slabs, any `border-radius`, or accent coverage exceeding `2–3%`.
 
 ---
 
@@ -125,7 +127,7 @@
 - **Typography:** Geometric sans Bold with sculptural oversized numerals (`4.5–8.5rem` in hero chamber, `3rem` in catalog chambers).
 - **Hero:** Left `1/3` solid black chamber holding giant white numeral (`04`) beside right `2/3` stark white headline & geometric visual.
 - **Buttons / CTAs:** Pure `#000000` solid & `2px` outlined rectangles.
-- **Playful Accent Usage:** Borrow oversized architectural numerals and alternating inverted black/white chambers to make monochrome interfaces feel bold, kinetic, and unmistakable.
+- **Graphic Energy Usage:** Borrow oversized architectural numerals and alternating inverted black/white chambers (Dial 2) to make monochrome interfaces feel bold, kinetic, and unmistakable.
 
 - **Signature Move:** Prove hierarchy works in 100% black, white, and one neutral gray using inverted chambers and giant scale before adding any color.
 - **What Breaks It:** Pastel tints, soft grays, drop shadows, or weakening the `2px` black grid walls.

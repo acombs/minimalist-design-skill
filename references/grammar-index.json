@@ -1,11 +1,12 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "canon_size": 13,
   "universal_invariants": [
     "Zero drop shadows — depth strictly via hairline rules, tonal stepping, or figure-ground polarity",
     "Neo-grotesk / geometric sans + monospace metadata default (serif reserved for Editorial Darkroom 23 or warm pull-quotes in Nordic 09)",
-    "0px sharp corners on layout frames by default (3–6px beveled corners allowed only in Rams 06 and Nordic 09; 50% circles strictly for Wayfinding 02 badges or status LEDs)",
-    "95%+ neutral surface area with signal-only accent color (<5% viewport area)",
+    "0px sharp corners on layout frames by default (3–6px beveled corners allowed only in Rams 06 and Nordic 09; tiny 6–8px circular LEDs strictly for Rams 06 hardware status — zero circular route discs or subway badges)",
+    "95%+ neutral surface area with signal-only accent color (<2–5% viewport area)",
+    "Principle over pastiche — translate modernist grid and hierarchy laws for real digital utility rather than literal transit or retro cosplay (no NYC MTA subway circles)",
     "Flush-left rag-right alignment (except centered ceremonial void in Japanese Ma 11)",
     "Tabular numerals (font-variant-numeric: tabular-nums) on all specs, metrics, prices, and indices"
   ],
@@ -26,10 +27,10 @@
     },
     {
       "id": "mode-c",
-      "name": "Swiss Graphic & Wayfinding",
-      "position": "Structured, Kinetic & Playful Minimalism",
+      "name": "Swiss Graphic & Editorial Wayfinding",
+      "position": "Structured, Scannable & Restrained Modernism",
       "file": "references/archetypes/mode-c-swiss-graphic.md",
-      "summary": "Vignelli structural bands, MTA circular route discs, Müller-Brockmann Col-5 tension, oversized Basel numerals."
+      "summary": "Vignelli slim structural bands, restrained circle-free Swiss wayfinding (crisp #FFFFFF white, numbered tabs, open 2px tables, 1px tags), Müller-Brockmann Col-5 tension, oversized Basel numerals."
     },
     {
       "id": "mode-d",
@@ -51,24 +52,24 @@
       "warmth": "cool-crisp",
       "playfulness": 1,
       "radius": "0px",
-      "accent": "#D92323",
+      "accent": "#C81E1E / #D92323",
       "best_for": ["landing", "editorial", "portfolio", "catalog", "brand-system"],
-      "signature_move": "Heavy black top Unigrid bar crowned by a 6px vermilion stripe + strict 12-col hairline chambers."
+      "signature_move": "Slim dark Unigrid top band crowned by a 3–6px vermilion hairline + strict 12-col hairline chambers (<3% accent)."
     },
     {
       "id": "02-vignelli-wayfinding",
       "specimen": "02",
-      "name": "Vignelli Wayfinding",
+      "name": "Vignelli Wayfinding (Restrained)",
       "mode": "mode-c",
       "file": "references/archetypes/mode-c-swiss-graphic.md",
-      "polarity": "mixed-signboard",
+      "polarity": "light-pure",
       "density": "high",
-      "warmth": "neutral-crisp",
-      "playfulness": 2,
-      "radius": "0px (50% route discs only)",
-      "accent": "#EE352E / #0039A6 / #00933C / #FCCC0A",
-      "best_for": ["dashboard", "directory", "docs", "app", "catalog", "onboarding"],
-      "signature_move": "Black overhead signboard with top white hairline + color-coded circular semantic badges and directional arrows."
+      "warmth": "crisp-white",
+      "playfulness": 1,
+      "radius": "0px (zero circles)",
+      "accent": "#C81E1E (<2% hairline & alert)",
+      "best_for": ["dashboard", "app", "briefing", "directory", "docs", "catalog"],
+      "signature_move": "Bright pure white (#FFFFFF), slim #111111 header with 3px vermilion hairline, quiet #F5F5F4 utility strip, numbered 01–05 tabs, open 2px-ruled light tables, and 1px rectangular micro-tags — zero subway circles."
     },
     {
       "id": "04-muller-brockmann-swiss",

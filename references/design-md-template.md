@@ -8,8 +8,8 @@ When Phase 3 is locked, generate `DESIGN.md` in the project root using this exac
 # DESIGN.md — <Project Name>
 
 > **Design Grammar:** <Primary Archetype(s) / Remix Summary>
-> **Mode:** <Mode A Gallery Silence | Mode B Tactile Industrial | Mode C Swiss Graphic | Mode D Architectural Dark>
-> **Playful Accent Dial:** <0 = Architectural Restraint | 1 = Functional Signal | 2 = Graphic & Wayfinding Energy>
+> **Mode:** <Mode A Gallery Silence | Mode B Tactile Industrial | Mode C Swiss Graphic & Editorial Wayfinding | Mode D Architectural Dark>
+> **Graphic Energy Dial:** <0 = Architectural Restraint | 1 = Editorial Signal | 2 = Expressive Graphic Tension>
 
 ---
 
@@ -19,8 +19,8 @@ When Phase 3 is locked, generate `DESIGN.md` in the project root using this exac
 
 ### Hard Invariants (Must Never Be Violated)
 1. **Zero Drop Shadows:** No blurred `box-shadow` elevation anywhere. Depth uses strictly <hairline rules | tonal neutral stepping | black/white polarity>.
-2. **Radius Law:** `<0px everywhere | 3–6px machined bevels only>` *(+ `50%` pure circles strictly for `<semantic badges / status LEDs>` if applicable)*.
-3. **Color Restraint:** `95%+` of viewport area remains in neutral surfaces (`<bg>` / `<surface>`). Accent color (`<accent hex>`) is limited to `<3–5%>` surface area exclusively for `<primary CTA, active indicators, semantic signals>`.
+2. **Radius Law:** `<0px everywhere (zero circles) | 3–6px machined bevels only>` *(tiny `6–8px` circular live LEDs allowed strictly in Braun/Rams `06` — never circular route/step badges)*.
+3. **Color Restraint:** `95%+` of viewport area remains in neutral surfaces (`<bg>` / `<surface>`). Accent color (`<accent hex>`) is limited to `<2–5%>` surface area exclusively for `<3px top hairline, active-tab rule, primary CTA, surgical alert signals>`.
 4. **Alignment & Measure:** `<Flush-left rag-right along X spine | Centered Ma void>`, prose measure capped at `<45–65ch>`, tabular numerals (`font-variant-numeric: tabular-nums`) on all numbers, metrics, dates, and indices.
 5. **Typography Discipline:** Strictly `<1–2>` typeface families with decisive scale jumps—no intermediate filler font sizes.
 
@@ -113,15 +113,15 @@ Copy directly into the application's root stylesheet (`tokens.css` or CSS theme 
 - **Data Tables & KPI Readouts:** <Horizontal rule rules, header casing, key/value proportions, tabular-nums, sticky/responsive behavior, zero zebra striping.>
 - **Forms & Inputs:** <Label placement & casing, border style, height, inline helper/error placement.>
 - **Buttons & CTAs:** <Primary fill/border/text/casing, secondary outline/stone style, tertiary link style, arrow usage.>
-- **Playful / Semantic Signals (Dial Level <0|1|2>):** <Exact permitted badges, circular route discs, LEDs, giant numerals, or directional arrows—and where they are forbidden.>
+- **Semantic & Graphic Signals (Dial Level <0|1|2>):** <Exact permitted `1px` sharp rectangular micro-tags, `3px` hairlines, numbered tabs, giant numerals, or directional arrows—and explicit ban on circular route/subway discs.>
 
 ---
 
 ## 5. Interactive & Edge-State Specifications
 
-- **Hover:** <Exact crisp state change — e.g., solid black → `#D92323`, row polarity invert, `1px` border darken — zero shadows or scale bounce.>
+- **Hover:** <Exact crisp state change — e.g., solid black → `#C81E1E`, subtle `#F7F7F6` row tint, `1px` border darken — zero shadows or scale bounce.>
 - **Focus (`:focus-visible`):** `outline: 2px solid var(--accent-primary); outline-offset: 2px;` (never soft blur glow).
-- **Active / Selected:** <Exact `3px` accent bar / inverted fill / status dot treatment.>
+- **Active / Selected:** <Exact `3px` accent bar / inverted fill / tiny hardware LED treatment.>
 - **Disabled:** `opacity: 0.42; border-style: dashed; cursor: not-allowed;` excluded via `:hover:not(:disabled)`.
 - **Loading / Empty / Error:** <Exact hairline architectural treatment for skeleton/empty/validation states.>
 
@@ -131,9 +131,10 @@ Copy directly into the application's root stylesheet (`tokens.css` or CSS theme 
 
 Downstream coding agents MUST reject any code introducing:
 - [ ] Any blurred `box-shadow` or glow effect
-- [ ] Generic rounded `12px–24px` bento cards or `999px` pill buttons (unless explicitly allowed for circular badges)
+- [ ] Generic rounded `12px–24px` bento cards, `999px` pill buttons, or circular route/step discs
+- [ ] Literal transit or retro pastiche (e.g., NYC MTA subway circles, stacked all-black signboard slabs, primary-color rainbow badges)
 - [ ] Purple/cyan/rainbow gradients, glassmorphic frosted overlays, or decorative blobs
-- [ ] Zebra-striped tables or vertical cell borders in standard horizontal data tables
+- [ ] Zebra-striped tables, solid black table header slabs (in restrained Swiss modes), or vertical cell borders in standard horizontal data tables
 - [ ] Unspecified intermediate font sizes, unaligned non-tabular numbers, or Lorem Ipsum
 - [ ] `<Project-specific anti-pattern #1 from chosen archetype>`
 - [ ] `<Project-specific anti-pattern #2 from chosen archetype>`

@@ -25,7 +25,7 @@ Keep the chrome razor-clean (single sticky top bar) with:
    - `Compare (2×)` (side-by-side picker for any two directions + compact 3-row Grammar Diff bar)
 2. **⊞ X-Ray Toggle (`Key: X`):** Overlays a subtle 12-column grid + dashed red outlines + `attr(data-anatomy)` labels onto the active mockup(s) so the user can inspect the underlying skeleton.
 3. **Compact Grammar Strip (outside the mockup bezel):** Displays for the active direction:
-   - Archetype lineage & Playfulness Dial level (`0`, `1`, or `2`)
+   - Archetype lineage & Graphic Energy Dial level (`0`, `1`, or `2`)
    - Clickable palette swatches (hex + semantic role)
    - Plain-English summary of **Grid**, **Typography**, **Lines/Radius**, and **Signature Move**
    - Component-level quick list (`Masthead`, `Hero/Header`, `Cards/List`, `Table/Specs`, `Buttons/CTAs`) so the user can easily say *"Take A's masthead + B's palette + C's table."*
