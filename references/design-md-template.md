@@ -26,7 +26,7 @@ Fill **every** value concretely—never leave placeholders (`TBD`, `neutral gray
 
 ### Hard Invariants (Must Never Be Violated)
 1. **Zero Drop Shadows:** No blurred `box-shadow` elevation anywhere. Depth uses strictly `<hairline rules | tonal neutral stepping | black/white polarity>`.
-2. **Radius Law:** `<0px everywhere (zero circles) | 3–6px machined bevels only>` *(tiny `6–8px` circular live LEDs allowed strictly in Braun/Rams `06` — never circular route/step badges)*.
+2. **Radius Law:** `<0px everywhere (strict) | 3–6px machined bevels only (bevel) | 12px obsidian cards + 999px pill CTAs (instrument — Nocturne Telemetry 25 only)>` *(never circular subway/route badges)*.
 3. **Color Restraint:** `95%+` of viewport area remains in neutral surfaces (`<bg>` / `<surface>`). Primary accent (`<accent hex>`) stays `<2–5%>` surface area exclusively for `<3px top hairline, active-tab rule, primary CTA, surgical alert signals>`.
 4. **Strict 5-Token Modular Type Scale:** Only `--t-micro`, `--t-meta`, `--t-body`, `--t-sub`, and `--t-display` may be used for `font-size`. Zero arbitrary intermediate sizes.
 5. **Alignment, Measure & Numerals:** `<Flush-left rag-right along X spine | Centered Ma void>`, prose measure capped at `<45–65ch>`, `tabular-nums` + true minus signs (`−`, U+2212) on all numbers, metrics, dates, and indices, and WCAG AA `>= 4.5:1` contrast on every text pair.
@@ -166,7 +166,7 @@ Downstream coding agents MUST reject any code introducing:
 Run after every UI change before considering work complete:
 
 ```bash
-node <path-to-minimalist-design-studio>/scripts/design-lint.mjs <frontend-src-dir> --radius-mode <strict|bevel> --max-sizes 5
+node <path-to-minimalist-design-studio>/scripts/design-lint.mjs <frontend-src-dir> --radius-mode <strict|bevel|instrument> --max-sizes 5
 ```
 
 Target: **0 hard invariant errors**, **strict `<= 5` distinct font sizes**, and **100% WCAG AA pass** on all token pairs.

@@ -1,6 +1,6 @@
-# Minimalist Design Studio (`minimalist-design-studio` v2.0)
+# Minimalist Design Studio (`minimalist-design-studio` v2.1)
 
-An end-to-end Agent Skill for **design-first modernist exploration**, **executable design-system compilation**, and **automated minimalist code auditing**—rooted in Massimo Vignelli, Swiss International grids, Dieter Rams / Braun industrial functionalism, Japanese *Ma*, museum white-cube clarity, and zero-glow architectural dark minimalism.
+An end-to-end Agent Skill for **design-first modernist exploration**, **executable design-system compilation**, and **automated minimalist code auditing**—rooted in Massimo Vignelli, Swiss International grids, Dieter Rams / Braun industrial functionalism, Japanese *Ma*, museum white-cube clarity, zero-glow architectural dark minimalism, and **Nocturne Telemetry** OLED precision instruments.
 
 Instead of stopping at vague moodboards or letting downstream coding sessions silently drift back into rounded-shadow SaaS slop, `minimalist-design-studio` runs a **5-phase closed loop**: inspects your idea (or existing repo), subtracts visual noise, lets you compare and live-tune 3 contrasting mockups, compiles `DESIGN.md` + ready-to-import CSS tokens, and mechanically verifies the built codebase with a zero-dependency linter.
 
@@ -31,7 +31,7 @@ Every direction, compiled `DESIGN.md`, and audited build enforces six foundation
 
 - **Zero Drop Shadows** — Depth and floating overlays use strictly hairline rules, tonal surface stepping (`4–8%`), or crisp figure–ground contrast (zero `backdrop-filter: blur`).
 - **Neo-Grotesk & Monospace Default** — Clean sans-serifs (`Helvetica Neue`, `Inter`, `Archivo`, `Futura`) paired with tabular monospace metadata. Classical serifs are reserved exclusively for *Editorial Darkroom (`23`)* or subtle pull-quotes in *Nordic Domestic (`09`)*.
-- **Sharp Geometry (`0px` Default)** — Pure rectangles everywhere by default (zero circular route/step badges); subtle `3–6px` machined bevels appear only in *Braun/Rams (`06`)* and *Nordic/Vitsoe (`09`)*; tiny `6–8px` `50%` circles appear strictly for hardware live LEDs in *Braun/Rams (`06`)*.
+- **Disciplined Radius Law** — Pure `0px` rectangles by default (`strict`); `3–6px` machined bevels only in *Braun/Rams (`06`)* and *Nordic/Vitsoe (`09`)* (`bevel`); soft `12px` obsidian cards + `999px` pill CTAs only in *Nocturne Telemetry (`25`)* (`instrument`)—zero circular subway badges or bubbly `20px+` bento cards.
 - **Strict 5-Token Type Scale & Optical Craft** — Hard cap of `<= 5` distinct `font-size` tokens (`--t-micro`..`--t-display`), `macro >= 2x micro` spacing rhythm, `tabular-nums`, true minus signs (`−`, U+2212), and **WCAG AA (`>= 4.5:1`)** contrast on all readable text.
 - **Signal-Only Color (`< 2–5%` Area)** — `95%+` neutral surfaces so a single surgical accent color marks hierarchy, primary actions, or semantic state.
 - **Anti-Slop & Anti-Pastiche Guardrail** — No glowing dark-mode gradients, glassmorphism, bubbly `20px` bento cards, zebra-striped tables, generic pill buttons, **or literal modernist cosplay** (such as NYC subway route circles or stacked all-black transit signboard slabs).
@@ -46,14 +46,14 @@ Every direction, compiled `DESIGN.md`, and audited build enforces six foundation
 
 ---
 
-## The 13 Curated Archetypes (4 Modes)
+## The 14 Curated Archetypes (4 Modes)
 
 | Mode | Spectrum Position | Included Archetypes | Reference Pack |
 | :--- | :--- | :--- | :--- |
 | **Mode A — Gallery Silence** | Ultra-minimalist, maximum *Ma* | **11** Japanese *Ma* · **17** Gallery White Cube · **08** Architectural Concrete | [mode-a-gallery-silence.md](./references/archetypes/mode-a-gallery-silence.md) |
 | **Mode B — Tactile Industrial** | Warm, machined, functional | **06** Braun / Dieter Rams · **09** Nordic / Vitsoe · **10** Precision Engineering Sheet | [mode-b-tactile-industrial.md](./references/archetypes/mode-b-tactile-industrial.md) |
 | **Mode C — Swiss Graphic & Editorial Wayfinding** | Structured, scannable & restrained | **01** Vignelli Unigrid · **02** Vignelli Wayfinding (Restrained) · **04** Müller-Brockmann · **05** Basel Modular | [mode-c-swiss-graphic.md](./references/archetypes/mode-c-swiss-graphic.md) |
-| **Mode D — Architectural Dark & Polarity** | Zero-glow dark & dual-pane | **13** Zen Ink Monochrome · **23** Editorial Darkroom · **24** Split-Canvas 50/50 | [mode-d-architectural-dark.md](./references/archetypes/mode-d-architectural-dark.md) |
+| **Mode D — Architectural Dark & Polarity** | Zero-glow dark, OLED telemetry & dual-pane | **13** Zen Ink Monochrome · **23** Editorial Darkroom · **24** Split-Canvas 50/50 · **25** Nocturne Telemetry | [mode-d-architectural-dark.md](./references/archetypes/mode-d-architectural-dark.md) |
 
 ---
 
@@ -64,9 +64,9 @@ Run directly against any CSS, HTML, JSX, TSX, Vue, or Svelte directory (requires
 ```bash
 node ~/.gemini/config/skills/minimalist-design-studio/scripts/design-lint.mjs ./src
 # Optional flags:
-#   --radius-mode strict|bevel   (strict = 0px default; bevel = <=6px for Rams/Nordic)
-#   --max-sizes 5                (enforces Vignelli's 5-token type-scale ceiling)
-#   --json                       (machine-readable output for CI or agent gates)
+#   --radius-mode strict|bevel|instrument   (0px strict | <=6px bevel | <=12px card + pill instrument)
+#   --max-sizes 5                           (enforces Vignelli's 5-token type-scale ceiling)
+#   --json                                  (machine-readable output for CI or agent gates)
 ```
 
 ---
@@ -96,14 +96,15 @@ Designed with progressive disclosure so agents only load the exact mode, specime
 ├── scripts/
 │   └── design-lint.mjs                             # Zero-dependency Node ESM minimalist design auditor
 └── references/
-    ├── grammar-index.json                          # Compact 13-archetype & specimen routing index
+    ├── grammar-index.json                          # Compact 14-archetype & specimen routing index
     ├── component-grammar.md                        # Component dictionary, 5-token scale & font pairing matrix
     ├── hard-patterns.md                            # Tufte dataviz, zero-shadow elevation, motion, mobile & states
     ├── mockup-harness-spec.md                      # Phase 2 harness spec (Live Taste Tuner, Before/After, X-Ray)
     ├── design-md-template.md                       # Executable Phase 4 DESIGN.md + starter token compiler
     ├── taste-profile-template.md                   # Optional user-local taste calibration schema
-    ├── specimens/                                  # 4 strict-5-scale gold-standard reference skeletons
+    ├── specimens/                                  # 5 strict-5-scale gold-standard reference skeletons
     │   ├── cockpit-dashboard.md
+    │   ├── nocturne-telemetry.md
     │   ├── editorial-monograph.md
     │   ├── technical-docs.md
     │   └── catalog-showcase.md

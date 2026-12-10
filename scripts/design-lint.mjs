@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Minimalist Design Studio — Zero-Dependency Static Design Auditor (v2.0.0)
+ * Minimalist Design Studio — Zero-Dependency Static Design Auditor (v2.1.0)
  *
  * Read-only analyzer using ONLY Node built-ins (node:fs, node:path).
  * Zero external packages, zero network calls, zero shell execution, zero writes.
@@ -9,7 +9,10 @@
  *   node scripts/design-lint.mjs <file-or-dir> [options]
  *
  * Options:
- *   --radius-mode strict|bevel   strict = 0px everywhere (default); bevel = <=6px (Rams 06 / Nordic 09)
+ *   --radius-mode strict|bevel|instrument
+ *       strict     = 0px everywhere (default)
+ *       bevel      = <=6px machined bevels (Braun/Rams 06, Nordic 09)
+ *       instrument = <=12px dark cards + 999px pill CTAs (Nocturne Telemetry 25)
  *   --max-sizes <N>              Max distinct font-size values allowed (default: 5, Vignelli Scale Law)
  *   --json                       Output structured JSON report
  */
@@ -46,7 +49,7 @@ function parseArgs(argv) {
 
 function printUsage() {
   console.log(
-    "Usage: node scripts/design-lint.mjs <file-or-dir> [--radius-mode strict|bevel] [--max-sizes 5] [--json]"
+    "Usage: node scripts/design-lint.mjs <file-or-dir> [--radius-mode strict|bevel|instrument] [--max-sizes 5] [--json]"
   );
 }
 
@@ -292,7 +295,7 @@ function analyze(opts) {
           const px = parsePx(tok);
           if (px === null) continue;
           if (px === Infinity) {
-            if (!isHardwareLed) {
+            if (!isHardwareLed && opts.radiusMode !== "instrument") {
               violated = true;
               reason = "50% circle radius is banned outside tiny Rams hardware LEDs (no subway/route discs).";
             }
@@ -302,6 +305,9 @@ function analyze(opts) {
           } else if (opts.radiusMode === "bevel" && px > 6) {
             violated = true;
             reason = `border-radius (${tok}) exceeds 6px machined bevel ceiling.`;
+          } else if (opts.radiusMode === "instrument" && px > 12 && px < 999) {
+            violated = true;
+            reason = `border-radius (${tok}) violates instrument mode (<=12px cards or 999px pill CTAs only).`;
           }
         }
         if (violated) {
@@ -412,9 +418,11 @@ function analyze(opts) {
         // Radii
         if (/^rounded/.test(base) && base !== "rounded-none" && base !== "rounded-[0px]" && base !== "rounded-[0]") {
           const isAllowedBevel = opts.radiusMode === "bevel" && /^(?:rounded-xs|rounded-sm|rounded|rounded-md|rounded-\[[1-6]px\])$/.test(base);
-          if (!isAllowedBevel) {
+          const isAllowedInstrument = opts.radiusMode === "instrument" && /^(?:rounded-xs|rounded-sm|rounded|rounded-md|rounded-lg|rounded-xl|rounded-full|rounded-\[(?:[1-9]|1[0-2]|999|9999)px\])$/.test(base);
+          if (!isAllowedBevel && !isAllowedInstrument) {
+            const modeLabel = opts.radiusMode === "strict" ? "0px strict" : opts.radiusMode === "bevel" ? "<=6px bevel" : "<=12px card / pill instrument";
             addIssue(errors, "radius-law", file, line,
-              `Tailwind radius utility "${tok}" violates ${opts.radiusMode === "strict" ? "0px strict" : "<=6px bevel"} radius law.`, tok);
+              `Tailwind radius utility "${tok}" violates ${modeLabel} radius law.`, tok);
           }
         }
 

@@ -68,7 +68,7 @@ Minimalist interfaces break when hover/focus/error states fall back to default b
 
 When the user remixes components across archetypes in Phase 3, enforce these 4 harmony laws:
 
-1. **One Radius Law Per Project:** Never mix `0px` Vignelli buttons with `6px` Nordic cards. Pick either **Pure `0px`** OR **Subtle `3–6px` Machined/Nordic** globally (tiny `6–8px` `50%` LEDs allowed strictly in Rams `06`—never circular route/step badges).
+1. **One Radius Law Per Project:** Never mix `0px` Vignelli buttons with `12px` Nocturne cards or `6px` Nordic bevels. Pick **one** global radius mode: **Strict `0px`**, **Machined/Nordic Bevel (`3–6px`)**, or **Nocturne Instrument (`12px` obsidian cards + `999px` pill CTAs, `25` only)**. Never use circular transit/route badges.
 2. **One Accent Budget (`< 2–5%`):** If borrowing Vignelli Unigrid (`#C81E1E`) + Rams controls (`#E85D04`), unify into **one** primary signal hue. Muted architectural green (`#146C43`) and ochre (`#8A5A00`) may appear strictly as quantitative telemetry signals (gains/caution)—never as decorative primary-color rainbow signage.
 3. **One Neutral Temperature:** Don't place cool blue-white (`#FFFFFF`) panels on warm oat (`#F7F5F0`) or concrete (`#E4E3DE`) unless intentionally stepped within the same temperature family (e.g., `#FFFFFF` bright Swiss ground + `#F5F5F4` quiet band, or `#F7F5F0` oat + `#EDE9E0` linen).
 4. **Expressive Graphic Dial Integration (Level 2):** When dialing up graphic energy inside a calm base (e.g., *04 Müller-Brockmann* or *08 Concrete* + Dial 2), add **at most two** modernist graphic devices—never transit cosplay:
@@ -109,4 +109,5 @@ Phase 2 HTML previews use CSP-safe native system stacks (`Helvetica Neue`, `Futu
 | **Basel Geometric (`05`)** | `Futura`, `Space Grotesk`, or `Plus Jakarta Sans` | `IBM Plex Mono` | `"tnum" 1, "ss01" 1` |
 | **Braun / Nordic / CAD (`06`, `09`, `10`)** | `Inter`, `DM Sans`, or `Helvetica Neue` | `IBM Plex Mono` or `Berkeley Mono` | `"tnum" 1, "zero" 1` |
 | **Gallery / Zen Ink (`08`, `11`, `13`, `17`)** | `Helvetica Neue` (`300`/`400`), `Inter`, or `Söhne` | `IBM Plex Mono` | `"tnum" 1` |
+| **Nocturne Telemetry (`25`)** | `SF Pro Display`, `Inter` (`400` Regular numerals & sentence case), or `Neue Haas Grotesk` | `SF Pro` / `Inter` tabular (mono optional) | `"tnum" 1, "cv05" 1` |
 | **Editorial Darkroom (`23`)** | `Newsreader`, `Instrument Serif`, or `Baskerville` + `Inter` body | `IBM Plex Mono` | `"tnum" 1, "liga" 1` |

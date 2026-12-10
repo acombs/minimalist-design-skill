@@ -1,7 +1,7 @@
 # Mode D: Architectural Dark & Polarity
 
-**Position on Spectrum:** Dramatic, zero-glow architectural dark modes and decisive dark-vs-light spatial splits.
-**Archetypes Covered:** `13` Zen Ink Monochrome · `23` Editorial Darkroom · `24` Split-Canvas 50/50.
+**Position on Spectrum:** Dramatic, zero-glow architectural dark modes, sculptural OLED telemetry instruments, and decisive dark-vs-light spatial splits.
+**Archetypes Covered:** `13` Zen Ink Monochrome · `23` Editorial Darkroom · `24` Split-Canvas 50/50 · `25` Nocturne Telemetry.
 
 ---
 
@@ -96,3 +96,47 @@
 
 - **Signature Move:** Separate "Why / Navigation / Context" (obsidian left pane) from "Content / Catalog / Data" (luminous ivory right pane) with zero seam border.
 - **What Breaks It:** Putting heavy competing visuals on both sides, breaking vertical balance, or adding borders/shadows along the center split.
+
+---
+
+## 25. Nocturne Telemetry (OLED Precision Instrument)
+
+- **Lineage:** Contemporary nocturnal cockpit instruments, high-altitude athletic telemetry, minimalist horology, and OLED-first data sculpture.
+- **Core Philosophy:** Pure pitch-black `#000000` silence where **colossal Regular-weight (`400`) tabular numerals** command the screen, paired with **calm sentence-case labels** (zero uppercase Swiss shouting), **short `26px` crisp white underline ticks** under secondary metrics, soft `12px` cool-slate obsidian panels (`#080A0D`), tactile `999px` pill CTAs, and **organic sculptural data visualizations** (mountain/ridge silhouettes, `270°` radial tick gauges, 365-spoke radial wheels, and topographic contours).
+
+### Design Tokens
+```css
+--bg-canvas: #000000;          /* Pure OLED pitch-black void */
+--bg-rail: #040507;            /* Subtle left navigation rail */
+--bg-surface: #080a0d;         /* Rounded 12px telemetry panel */
+--border-card: #191d24;        /* Whisper-thin cool-slate border */
+--ink-primary: #eef1f5;        /* Crisp pale silver-white */
+--ink-secondary: #9aa3af;      /* Quiet cool-slate secondary */
+--ink-meta: #828b98;           /* Verified >= 5.5:1 WCAG AA metadata */
+--slate-fill: #1b2029;         /* Smooth silhouette / ridge fill */
+--accent-primary: #a69d8e;     /* Warm muted stone (peak / endurance highlight) */
+--signal-alert: #cf6b6b;       /* Dusty coral (off-course / depletion threshold ONLY) */
+--cta-silver: #cfd4da;         /* Tactile watch/mobile solid pill button */
+--radius-card: 12px;           /* Instrument radius mode (`--radius-mode instrument`) */
+--radius-nav: 8px;
+--radius-pill: 999px;
+```
+
+### Grid, Typography & Components
+- **Grid:** Two complementary layouts depending on context:
+  - *Analytical Detail:* Quiet `200px` left sidebar (`#040507`, thin `1.35px` stroke icons, `#14181E` `8px`-rounded active highlight) beside a hero metric summary row and `12px`-rounded `#080A0D` visualization cards.
+  - *Live Glanceable Instrument:* Pure `#000000` full-bleed `1.75fr / 1fr` split divided by a single `1px solid #14181E` vertical seam—one colossal Regular-weight number commanding 60%+ of the viewport beside a quiet context rail.
+- **Typography:** Clean humanist/neo-grotesk sans (`SF Pro Display`, `Inter`, `Helvetica Neue`) at **Regular (`400`) weight**—never heavy bold `700` glare and **never tracked all-caps monospace headers**. Every heading, tab, and caption uses calm **Sentence case** (`Cols on the route`, `The year as a wheel`, `Back to course`). Tabular numerals (`font-variant-numeric: tabular-nums`) everywhere.
+- **Signature Micro-Motif (Short White Metric Bar):**
+  - *Hero metric:* Full-width `1px solid #222730` hairline with a crisp `2px` bright-white progress segment at left, with the quiet sentence-case label directly **below** the hairline.
+  - *Secondary KPIs:* Regular-weight metric + muted unit → sentence-case label → **`26px × 1.5px` crisp white horizontal bar** directly underneath.
+- **Sculptural Data Visualizations (Not Boxy Tables):**
+  - *Smooth Silhouettes:* Soft Gaussian/bezier mountain or momentum ridges (`#1B2029` fill, `1px` `#47505E` stroke) with vertical drop hairlines, solid white pinpoint summit dots (hollow rings for upcoming milestones), and floating centered labels in open black air.
+  - *Radial Tick Gauges:* Open `270°` circular tick-mark dials with crisp white progress arc, delicate dusty-coral (`#CF6B6B`) low-threshold zone, and calm centered Regular-weight readout.
+  - *Radial Wheels & Topographic Contours:* Circular 365-spoke timeline wheels (`#A69D8E` warm-stone peaks) and concentric dark-slate contour lines (`#222730`) with muted coral deviation vectors.
+- **Buttons & Controls:** Tactile `999px` pill buttons—crisp `1px solid #262B34` hollow pills on desktop (`Export GPX`, `Refresh brief`) and high-legibility `#CFD4DA` silver-chalk solid pills with `#0A0B0D` ink on compact/watch/mobile primary actions.
+- **Atmospheric Photography (Optional Hero):** Low-key desaturated photography may fade seamlessly via black edge masks into `#000000` so a single monumental hero number floats in dark negative space.
+- **App / Dashboard Adaptation:** Ideal for dark-mode-only metrics dashboards, fitness/biometric telemetry, financial/ops cockpits, companion watch/mobile views, and analytics suites where quiet calm and instant glanceable scale beat spreadsheet density.
+
+- **Signature Move:** Let a single colossal Regular-weight (`400`) number float in pure `#000000` silence, anchor every secondary stat with a tiny `26px` crisp white underline bar, and replace noisy charts with sculptural slate silhouettes and radial tick dials.
+- **What Breaks It:** Loud uppercase monospace Swiss labels, chunky bold `700` numerals, neon purple/cyan SaaS glows, glassmorphism (`backdrop-filter: blur`), drop shadows, or harsh multi-color chart rainbows.

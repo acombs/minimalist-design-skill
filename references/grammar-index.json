@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "canon_size": 13,
+  "version": "2.1.0",
+  "canon_size": 14,
   "type_scale_limit": 5,
   "hard_patterns": "references/hard-patterns.md",
   "linter_script": "scripts/design-lint.mjs",
@@ -9,6 +9,10 @@
     "dashboard": "references/specimens/cockpit-dashboard.md",
     "app": "references/specimens/cockpit-dashboard.md",
     "briefing": "references/specimens/cockpit-dashboard.md",
+    "telemetry": "references/specimens/nocturne-telemetry.md",
+    "fitness": "references/specimens/nocturne-telemetry.md",
+    "analytics": "references/specimens/nocturne-telemetry.md",
+    "dark-dashboard": "references/specimens/nocturne-telemetry.md",
     "editorial": "references/specimens/editorial-monograph.md",
     "portfolio": "references/specimens/editorial-monograph.md",
     "landing": "references/specimens/editorial-monograph.md",
@@ -20,7 +24,7 @@
   "universal_invariants": [
     "Zero drop shadows — depth strictly via hairline rules, tonal stepping, or crisp figure-ground polarity (zero backdrop-filter blur)",
     "Neo-grotesk / geometric sans + monospace metadata default (serif reserved for Editorial Darkroom 23 or warm pull-quotes in Nordic 09)",
-    "0px sharp corners on layout frames by default (3–6px beveled corners allowed only in Rams 06 and Nordic 09; tiny 6–8px circular LEDs strictly for Rams 06 hardware status — zero circular route discs or subway badges)",
+    "Strict radius discipline per mode: 0px default (strict); 3–6px beveled corners only in Rams 06 and Nordic 09 (bevel); soft 12px obsidian cards + 999px pill CTAs only in Nocturne Telemetry 25 (instrument) — zero circular subway/route discs",
     "Strict 5-token modular type scale (--t-micro, --t-meta, --t-body, --t-sub, --t-display) + WCAG AA >= 4.5:1 contrast on all readable text",
     "95%+ neutral surface area with signal-only accent color (<2–5% viewport area)",
     "Principle over pastiche — translate modernist grid and hierarchy laws for real digital utility rather than literal transit or retro cosplay (no NYC MTA subway circles)",
@@ -52,9 +56,9 @@
     {
       "id": "mode-d",
       "name": "Architectural Dark & Polarity",
-      "position": "Cinematic Dark & Dual-Pane Contrast",
+      "position": "Cinematic Dark, Nocturne Telemetry & Dual-Pane Contrast",
       "file": "references/archetypes/mode-d-architectural-dark.md",
-      "summary": "Zero-glow sumi/espresso dark walls, bone/chalk typography, and decisive dark-vs-light vertical splits."
+      "summary": "Zero-glow sumi/espresso dark walls, pure OLED Nocturne Telemetry instruments (colossal Regular numerals, short white metric bars, sculptural gauges), and decisive dark-vs-light vertical splits."
     }
   ],
   "archetypes": [
@@ -252,6 +256,21 @@
       "accent": "#101010 / #F9F9F6 polarity",
       "best_for": ["app", "portfolio", "landing", "docs", "wizard"],
       "signature_move": "Anchored 42% obsidian left narrative/nav pane meeting a 58% luminous ivory catalog/workspace pane with zero seam border."
+    },
+    {
+      "id": "25-nocturne-telemetry",
+      "specimen": "25",
+      "name": "Nocturne Telemetry",
+      "mode": "mode-d",
+      "file": "references/archetypes/mode-d-architectural-dark.md",
+      "polarity": "dark-oled",
+      "density": "low-medium",
+      "warmth": "cool-slate-black",
+      "playfulness": 0,
+      "radius": "12px cards / 999px pill CTAs (instrument mode)",
+      "accent": "#A69D8E stone + #CF6B6B alert (<2%)",
+      "best_for": ["telemetry", "fitness", "dashboard", "analytics", "dark-dashboard", "mobile-instrument"],
+      "signature_move": "Pure #000000 OLED silence, colossal Regular-weight (400) tabular numerals, calm sentence-case labels with 26px crisp white under-bars, 12px slate-bordered cards, pill CTAs, and sculptural ridge silhouettes & 270° radial tick dials."
     }
   ]
 }
